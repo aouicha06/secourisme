@@ -1,0 +1,20 @@
+body { font-family: 'Segoe UI', sans-serif; background-color: #f0f4f8; margin: 0; color: #333; }
+header { background: white; padding: 30px; text-align: center; border-bottom: 5px solid #00a8ff; }
+header img { width: 120px; border-radius: 50%; border: 3px solid #00a8ff; }
+h1 { display: inline-block; background: #e84118; color: white; padding: 10px 30px; border-radius: 50px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+h2 { color: #00a8ff; border-left: 5px solid #e84118; padding-left: 15px; }
+
+nav { background: #2f3640; position: sticky; top: 0; z-index: 1000; }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; }
+nav ul li a { display: block; color: white; padding: 12px 15px; text-decoration: none; font-size: 14px; }
+nav ul li a:hover { background: #00a8ff; }
+
+main { max-width: 800px; margin: 20px auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.1); }
+.qrcode { position: fixed; bottom: 20px; right: 20px; width: 80px; border: 2px solid #00a8ff; background: white; }
+table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+th { background: #00a8ff; color: white; padding: 10px; }
+td { border: 1px solid #ddd; padding: 10px; }
+
+footer { background: #2f3640; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+pre { background: #1e272e; color: #00d2d3; padding: 10px; font-size: 10px; }
+.btn { display: inline-block; padding: 10px 20px; background: #27ae60; color: white; text-decoration: none; border-radius: 5px; margin-top: 20px; }
